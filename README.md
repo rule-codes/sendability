@@ -4,6 +4,14 @@ Use this package to carry a value that is not Sendable across a concurrency boun
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/sendability", branch: "main")`
+- `.product(name: "Sendability", package: "sendability")`
+- `.product(name: "Sendability Test Support", package: "sendability")`
+
 ## Products
 
 - `Sendability` (library)
