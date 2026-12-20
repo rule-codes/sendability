@@ -36,7 +36,7 @@ extension `Sendability.Laws Tests`.`Every unchecked assertion of sendability kee
         #expect(box)
     }
 
-    @Test(arguments: [Int.min, 0, 42])
+    @Test(.timeLimit(.minutes(1)), arguments: [Int.min, 0, 42])
     func `a value that is not Sendable crosses isolation unchanged`(value: Int) async {
         let integer = await Sendability.Laws.transfer({ value }, observe: { $0 })
         let token = await Sendability.Laws.transfer({ Token(id: value) }, observe: { $0.id })
