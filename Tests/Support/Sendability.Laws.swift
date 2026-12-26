@@ -2,7 +2,6 @@ public import Sendability
 
 extension Sendability {
 
-    @frozen
     public enum Laws {}
 }
 
