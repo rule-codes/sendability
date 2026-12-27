@@ -1,0 +1,9 @@
+[
+  {
+    "place": "Sources/Sendability/Sendability.Unchecked.swift Sendability.Unchecked unchecked Sendable",
+    "digest": "56865a3ed4056af9",
+    "claim": "caller",
+    "reason": "The type exists to let a caller state that a value the compiler cannot prove Sendable may cross. The one public way to make it is init(__unchecked:), whose label marks the statement, and the value is a let that is never written again. The other ways fail: sending hands a value over once, while this wrapper may be shared and kept; an actor, a lock or an atomic would own the value and make every read wait or copy, which is another type; a condition Value: Sendable leaves nothing to state.",
+    "writer": 9713
+  }
+]

@@ -47,7 +47,7 @@ extension Sendability.Unchecked where Value: ~Copyable {
 
     // SAFETY: the laws state what `init(__unchecked:)` keeps, so they make the assertion from a fresh value.
     @inlinable
-    public init(making make: () -> Value) {
+    init(making make: () -> Value) {
         self.init(__unchecked: make())
     }
 }
