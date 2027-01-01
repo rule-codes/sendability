@@ -15,7 +15,7 @@ let package = Package(
         .library(name: "Sendability", targets: ["Sendability"]),
         .library(name: "Sendability Test Support", targets: ["Sendability Test Support"]),
     ],
-    dependencies: [],
+    dependencies: [.package(url: "https://github.com/rule-codes/standard-library-extensions", branch: "main")],
     targets: [
         .target(
             name: "Sendability",
@@ -34,6 +34,7 @@ let package = Package(
             dependencies: [
                 .target(name: "Sendability"),
                 .target(name: "Sendability Test Support"),
+                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions"),
             ],
             path: "Tests/Sendability Tests"
         ),
